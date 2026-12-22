@@ -7,7 +7,7 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-transformers = "^4.40.2"
+transformers = "^5.25.0"
 torch = "^2.3.0"
 flask = "^3.0.3"
 jupyter = "^1.0.0"
